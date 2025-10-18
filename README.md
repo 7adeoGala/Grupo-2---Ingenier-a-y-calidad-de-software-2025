@@ -1,0 +1,1 @@
+Punto 2 de la tarea de clase del día 17/10/2025.
